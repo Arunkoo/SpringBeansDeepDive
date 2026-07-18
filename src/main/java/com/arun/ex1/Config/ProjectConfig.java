@@ -13,4 +13,18 @@ public class ProjectConfig {
         v.setName("Mustang");
         return v;
     }
+
+    @Bean
+    Vehicle vehicle2(){
+        Vehicle v = new Vehicle();
+        v.setName("BMW");
+        return v;
+    }
+
+    @Bean
+    Vehicle vehicle3(){
+        Vehicle v = new Vehicle();
+        v.setName("Ferrari");
+        return v;
+    }
 }
