@@ -8,7 +8,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class DeepDiveBeans1 {
     public static void main(String[] args){
         var context = new AnnotationConfigApplicationContext(ProjectConfig.class);
-        var vh = context.getBean(Vehicle.class);
+        var vh = context.getBean("Ferrari",Vehicle.class);
         System.out.println("Vehicle is: " + vh.getName());
     }
 }

@@ -3,25 +3,27 @@ package com.arun.ex1.Config;
 import com.arun.ex1.Beans.Vehicle;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Description;
 
 @Configuration
 public class ProjectConfig {
 
-    @Bean
+    @Bean(name = "Mustang")
     Vehicle vehicle1(){
         Vehicle v = new Vehicle();
         v.setName("Mustang");
         return v;
     }
 
-    @Bean
+    @Bean(value = "BMW")
     Vehicle vehicle2(){
         Vehicle v = new Vehicle();
         v.setName("BMW");
         return v;
     }
 
-    @Bean
+    @Bean("Ferrari")
+    @Description("This is sports car")
     Vehicle vehicle3(){
         Vehicle v = new Vehicle();
         v.setName("Ferrari");
