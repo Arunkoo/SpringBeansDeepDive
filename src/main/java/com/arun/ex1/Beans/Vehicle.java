@@ -15,8 +15,10 @@ public class Vehicle {
         return name;
     }
 
-    @PostConstruct
-    public void Intialize(){
-        this.setName("Audi");
+    @Override
+    public String toString() {
+        return "Vehicle{" +
+                "name='" + name + '\'' +
+                '}';
     }
 }
