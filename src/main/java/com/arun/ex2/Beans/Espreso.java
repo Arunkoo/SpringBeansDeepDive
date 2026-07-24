@@ -1,10 +1,10 @@
 package com.arun.ex2.Beans;
 import org.springframework.stereotype.Component;
 
-@Component
+@Component("espresso")
 public class Espreso implements Coffee{
     @Override
     public String makeCoffee() {
-        return "Espreso Coffee";
+        return "Espresso Coffee";
     }
 }
