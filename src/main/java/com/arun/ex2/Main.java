@@ -10,6 +10,6 @@ public class Main {
         var ctx = new AnnotationConfigApplicationContext(ProjectConfig.class);
         var coffeeShop = ctx.getBean(CoffeeShop.class);
         Coffee coffee = coffeeShop.getCoffee();
-        System.out.println("Coffee type is: " + coffee);
+        System.out.println("Coffee type is: " + coffee.makeCoffee());
     }
 }
