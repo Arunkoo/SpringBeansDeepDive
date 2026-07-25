@@ -10,7 +10,8 @@ public class Main {
         var session1 = ctx.getBean(UserSession.class);
         var session2 = ctx.getBean(UserSession.class);
 
-        System.out.println("session1: " + session1.hashCode() + " session2: " +  session2.hashCode());
+        System.out.println("session1 hashcode" + session1.hashCode() + " session2 hashcode " +  session2.hashCode());
+        System.out.println("session1 id: " + session1.getSessionId() + " session2 id " +  session2.getSessionId());
 
     }
 }
